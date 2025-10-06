@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 public class operaciones {
     public static void main(String [] args){
-        int n1,n2,suma;
+        int n1,n2,suma,resta;
         Scanner lectura=new Scanner(System.in);
         //entrada
         System.out.println("Ingresar Numero 1");
@@ -14,7 +14,9 @@ public class operaciones {
         n2=lectura.nextInt();
         //proceso
         suma=n1+n2;
+        resta=n1-n2;
         //salida
                 System.out.println("la suma es: "+suma);
+                System.out.println("la resta es: "+resta);
     }
 }
